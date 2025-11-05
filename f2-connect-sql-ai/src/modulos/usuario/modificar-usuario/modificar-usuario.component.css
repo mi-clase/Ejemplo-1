@@ -1,0 +1,112 @@
+.mensaje-exito {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.mensajes-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+}
+
+.mensajes-error ul {
+    margin: 5px 0;
+    padding-left: 20px;
+}
+
+.mensajes-error li {
+    margin: 5px 0;
+}
+
+.form-group {
+    margin: 15px 0;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Estilos específicos para el campo de selección */
+.form-group select {
+    background-color: #fff;
+    cursor: pointer;
+    height: 38px; /* Misma altura que los inputs */
+}
+
+/* Estilo para cuando el select está enfocado */
+.form-group select:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Estilo para las opciones del select */
+.form-group option {
+    padding: 8px;
+}
+
+.btn-container {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Efecto hover para los botones */
+.btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Estilo para el contenedor del formulario */
+.programmer-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para los mensajes informativos */
+.form-group small {
+    display: block;
+    margin-top: 5px;
+    color: #6c757d;
+    font-size: 12px;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
